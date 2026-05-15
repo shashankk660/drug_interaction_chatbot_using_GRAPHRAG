@@ -1,0 +1,19 @@
+# DDI Graph RAG — additional requirements
+# Run: pip install -r requirements_ddi.txt
+
+# HuggingFace datasets (DDI corpus loader)
+datasets>=2.19.0
+
+# Neo4j Python driver (v5 required for native vector index)
+neo4j>=5.19.0
+
+# In-memory graph construction
+networkx>=3.3
+
+# Progress bars
+tqdm>=4.66.0
+
+# ── Already in the existing project requirements.txt ──
+sentence-transformers>=2.7.0
+langchain-text-splitters>=0.2.0
+python-dotenv>=1.0.0
